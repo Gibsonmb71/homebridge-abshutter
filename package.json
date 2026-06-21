@@ -1,0 +1,51 @@
+{
+  "name": "homebridge-abshutter",
+  "displayName": "AB Shutter",
+  "version": "0.1.0",
+  "description": "Homebridge plugin for AB Shutter3 Bluetooth camera shutter buttons.",
+  "license": "MIT",
+  "author": "Gibsonmb71",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "config.schema.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "homebridge-plugin",
+    "homebridge",
+    "bluetooth",
+    "hid",
+    "button",
+    "homekit"
+  ],
+  "engines": {
+    "node": "^22 || ^24",
+    "homebridge": "^1.8.0 || ^2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gibsonmb71/homebridge-abshutter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Gibsonmb71/homebridge-abshutter/issues"
+  },
+  "homepage": "https://github.com/Gibsonmb71/homebridge-abshutter#readme",
+  "scripts": {
+    "build": "tsc",
+    "watch": "nodemon",
+    "test": "npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "homebridge": "^2.1.0",
+    "nodemon": "^3.1.10",
+    "typescript": "^5.8.3"
+  },
+  "peerDependencies": {
+    "homebridge": "^1.8.0 || ^2.0.0"
+  }
+}

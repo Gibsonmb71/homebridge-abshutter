@@ -1,0 +1,15 @@
+{
+  "bridge": {
+    "name": "Homebridge Dev",
+    "username": "0E:AD:A8:AA:BB:CC",
+    "port": 51826,
+    "pin": "031-45-154"
+  },
+  "accessories": [],
+  "platforms": [
+    {
+      "name": "AB Shutter",
+      "platform": "ABShutter"
+    }
+  ]
+}

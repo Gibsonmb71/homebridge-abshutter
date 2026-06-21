@@ -1,0 +1,81 @@
+{
+  "pluginAlias": "ABShutter",
+  "pluginType": "platform",
+  "singular": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Name",
+        "type": "string",
+        "default": "AB Shutter"
+      },
+      "deviceNamePrefix": {
+        "title": "Device Name Prefix",
+        "type": "string",
+        "default": "AB Shutter3",
+        "description": "Only Bluetooth devices whose advertised name starts with this text will be discovered."
+      },
+      "autoDiscover": {
+        "title": "Auto Discover",
+        "type": "boolean",
+        "default": true,
+        "description": "Automatically add newly discovered AB Shutter devices as HomeKit buttons."
+      },
+      "scanIntervalSeconds": {
+        "title": "Scan Interval Seconds",
+        "type": "integer",
+        "minimum": 10,
+        "maximum": 3600,
+        "default": 30
+      },
+      "buttonDebounceMs": {
+        "title": "Button Debounce Milliseconds",
+        "type": "integer",
+        "minimum": 100,
+        "maximum": 5000,
+        "default": 750
+      },
+      "triggerKeyCodes": {
+        "title": "Trigger Key Codes",
+        "type": "array",
+        "items": {
+          "type": "integer"
+        },
+        "default": [
+          115
+        ],
+        "description": "Linux input key codes that should trigger the HomeKit button. 115 is KEY_VOLUMEUP."
+      },
+      "ignoredDeviceIds": {
+        "title": "Ignored Device IDs",
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "default": []
+      },
+      "devices": {
+        "title": "Known Devices",
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "properties": {
+            "id": {
+              "title": "Bluetooth ID",
+              "type": "string"
+            },
+            "name": {
+              "title": "HomeKit Name",
+              "type": "string"
+            }
+          }
+        },
+        "default": []
+      }
+    }
+  }
+}
